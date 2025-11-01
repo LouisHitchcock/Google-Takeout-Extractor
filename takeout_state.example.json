@@ -1,0 +1,23 @@
+{
+  "errors": {
+    "takeout-20240115-001.zip": "[Errno 5] Input/output error"
+  },
+  "processed": {
+    "takeout-20240101-001.zip": {
+      "moved_to": "/path/to/processed/takeout-20240101-001.zip",
+      "ts": 1704096000,
+      "verified": true
+    },
+    "takeout-20240101-002.zip": {
+      "moved_to": "/path/to/processed/takeout-20240101-002.zip",
+      "ts": 1704096100,
+      "verified": true,
+      "repaired": 2
+    },
+    "takeout-20240101-003.zip": {
+      "moved_to": "/path/to/processed/takeout-20240101-003.zip",
+      "ts": 1704096200,
+      "verified": false
+    }
+  }
+}
